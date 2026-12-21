@@ -1,0 +1,22 @@
+public class Solution {
+	public void moveZeroes(int[] nums) {
+		int size = nums.length;
+		if (size == 0 || size == 1) {
+			return;
+		}
+
+		int one = 0;
+		int two = 0;
+		while (one < size) {
+			if (nums[one] != 0) {
+				int temp = nums[one];
+				nums[one] = nums[two];
+				nums[two] = temp;
+				one++;
+				two++;
+			} else {
+				one++;
+			}
+		}
+	}
+}
