@@ -28,4 +28,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/yashJava-png/DSA/tree/master/0136-single-number) |
+## Math
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/yashJava-png/DSA/tree/master/3894-traffic-signal-color) |
+## String
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/yashJava-png/DSA/tree/master/3894-traffic-signal-color) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/yashJava-png/DSA/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
