@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/yashJava-png/DSA/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/yashJava-png/DSA/tree/master/0066-plus-one) |
 | [0136-single-number](https://github.com/yashJava-png/DSA/tree/master/0136-single-number) |
+| [0217-contains-duplicate](https://github.com/yashJava-png/DSA/tree/master/0217-contains-duplicate) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -42,4 +43,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3894-traffic-signal-color](https://github.com/yashJava-png/DSA/tree/master/3894-traffic-signal-color) |
+## Hash Table
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/yashJava-png/DSA/tree/master/0217-contains-duplicate) |
+## Sorting
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/yashJava-png/DSA/tree/master/0217-contains-duplicate) |
 <!---LeetCode Topics End-->
